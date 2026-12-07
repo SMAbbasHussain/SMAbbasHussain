@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="184" viewBox="0 0 412 184" fill="none" role="img" aria-label="Velo — ANDROID · MONOCHROME OLED">
+  <defs>
+    <linearGradient id="bg_velo_light" x1="0" y1="0" x2="412" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="100%" stop-color="#f5efe4"/>
+    </linearGradient>
+    <radialGradient id="glow_velo_light" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#3a3f47" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#fdfbf7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top_velo_light" x1="20" y1="0" x2="210" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3a3f47" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#3a3f47" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip_velo_light">
+      <rect x="0.5" y="0.5" width="411" height="183" rx="13"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .live-dot { animation: blink 2.2s ease-in-out infinite; }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+
+      .eq { transform-box: fill-box; transform-origin: center bottom; }
+      .eq1 { animation: eqBounce 1.5s ease-in-out infinite; }
+      .eq2 { animation: eqBounce 1.2s ease-in-out 0.2s infinite; }
+      .eq3 { animation: eqBounce 1.7s ease-in-out 0.4s infinite; }
+      .eq4 { animation: eqBounce 1.1s ease-in-out 0.1s infinite; }
+      .eq5 { animation: eqBounce 1.6s ease-in-out 0.35s infinite; }
+      .eq6 { animation: eqBounce 1.3s ease-in-out 0.5s infinite; }
+      .eq7 { animation: eqBounce 1.45s ease-in-out 0.25s infinite; }
+      @keyframes eqBounce {
+        0%, 100% { transform: scaleY(0.35); }
+        50% { transform: scaleY(1); }
+      }
+    
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip_velo_light)">
+    <rect x="0.5" y="0.5" width="411" height="183" rx="13" fill="url(#bg_velo_light)"/>
+    <rect x="0" y="0" width="412" height="184" fill="url(#glow_velo_light)"/>
+    <rect x="20" y="1" width="170" height="2" rx="1" fill="url(#top_velo_light)"/>
+
+    <!-- Top-left Kicker Pill -->
+    <rect x="20" y="18" width="175" height="21" rx="10.5" fill="#ffffff" stroke="#e2d9cb" stroke-width="1"/>
+    <circle class="" cx="31" cy="28.5" r="3" fill="#3a3f47"/>
+    <text x="40" y="31.5" class="mono" font-size="8.6" font-weight="600" letter-spacing="0.55" fill="#3a3f47">ANDROID · MONOCHROME OLED</text>
+
+    <!-- Title -->
+    <text x="20" y="66" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#17191f">Velo</text>
+
+    <!-- Right-side Animated Domain Visual -->
+
+    <rect x="276" y="16" width="120" height="58" rx="9" fill="#f2ede4" stroke="#d8cfc0" stroke-width="1.2"/>
+    <circle cx="302" cy="45" r="14" fill="none" stroke="#17191f" stroke-opacity="0.28" stroke-width="1.3"/>
+    <polygon points="298,38 298,52 310,45" fill="#17191f"/>
+    <rect class="eq eq1" x="332" y="42" width="4.5" height="18" rx="2.2" fill="#17191f" fill-opacity="0.9"/><rect class="eq eq2" x="340" y="32" width="4.5" height="28" rx="2.2" fill="#b56e22" fill-opacity="0.9"/><rect class="eq eq3" x="348" y="38" width="4.5" height="22" rx="2.2" fill="#17191f" fill-opacity="0.9"/><rect class="eq eq4" x="356" y="28" width="4.5" height="32" rx="2.2" fill="#b56e22" fill-opacity="0.9"/><rect class="eq eq5" x="364" y="36" width="4.5" height="24" rx="2.2" fill="#17191f" fill-opacity="0.9"/><rect class="eq eq6" x="372" y="31" width="4.5" height="29" rx="2.2" fill="#17191f" fill-opacity="0.9"/><rect class="eq eq7" x="380" y="43" width="4.5" height="17" rx="2.2" fill="#b56e22" fill-opacity="0.9"/>
+    
+
+    <!-- Description -->
+    <text x="20" y="95" class="sans" font-size="11.6" fill="#525a65">Zero-bloat monochrome OLED Android player with precision</text>
+    <text x="20" y="112" class="sans" font-size="11.6" fill="#525a65">cinema scrubbing gestures, Media3 hardware decoding,</text>
+    <text x="20" y="129" class="sans" font-size="11.6" fill="#525a65">subtitle &amp; audio DSP tuning, and biometric private vault.</text>
+
+    <!-- Bottom Tech Pills -->
+    <rect x="20" y="148" width="53" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="46.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">Kotlin</text>
+    <rect x="79" y="148" width="60" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="109.0" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">Compose</text>
+    <rect x="145" y="148" width="53" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="171.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">Media3</text>
+    <rect x="204" y="148" width="53" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="230.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">Coil 3</text>
+    <rect x="263" y="148" width="79" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="302.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">Apache-2.0</text>
+
+    <!-- Corner Link Arrow -->
+    <text x="392" y="163" text-anchor="end" class="sans" font-size="14" font-weight="600" fill="#3a3f47" fill-opacity="0.85">&#8599;</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="411" height="183" rx="13" stroke="#dfd7ca" stroke-width="1"/>
+</svg>

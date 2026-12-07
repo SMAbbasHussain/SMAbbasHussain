@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="184" viewBox="0 0 412 184" fill="none" role="img" aria-label="SyncWave — LIVE DEMO · LOCAL-FIRST">
+  <defs>
+    <linearGradient id="bg_syncwave_light" x1="0" y1="0" x2="412" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="100%" stop-color="#f5efe4"/>
+    </linearGradient>
+    <radialGradient id="glow_syncwave_light" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#2e6f4c" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#fdfbf7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top_syncwave_light" x1="20" y1="0" x2="210" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2e6f4c" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#2e6f4c" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip_syncwave_light">
+      <rect x="0.5" y="0.5" width="411" height="183" rx="13"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .live-dot { animation: blink 2.2s ease-in-out infinite; }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+
+      .w1 { transform-origin: 336px 45px; animation: waveOut 3.2s ease-out infinite; }
+      .w2 { transform-origin: 336px 45px; animation: waveOut 3.2s ease-out 1.05s infinite; }
+      .w3 { transform-origin: 336px 45px; animation: waveOut 3.2s ease-out 2.1s infinite; }
+      @keyframes waveOut {
+        0% { transform: scale(0.45); opacity: 0.9; }
+        100% { transform: scale(2.05); opacity: 0; }
+      }
+    
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip_syncwave_light)">
+    <rect x="0.5" y="0.5" width="411" height="183" rx="13" fill="url(#bg_syncwave_light)"/>
+    <rect x="0" y="0" width="412" height="184" fill="url(#glow_syncwave_light)"/>
+    <rect x="20" y="1" width="170" height="2" rx="1" fill="url(#top_syncwave_light)"/>
+
+    <!-- Top-left Kicker Pill -->
+    <rect x="20" y="18" width="163" height="21" rx="10.5" fill="#ffffff" stroke="#e2d9cb" stroke-width="1"/>
+    <circle class="live-dot" cx="31" cy="28.5" r="3" fill="#2e6f4c"/>
+    <text x="40" y="31.5" class="mono" font-size="8.6" font-weight="600" letter-spacing="0.55" fill="#2e6f4c">LIVE DEMO · LOCAL-FIRST</text>
+
+    <!-- Title -->
+    <text x="20" y="66" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#17191f">SyncWave</text>
+
+    <!-- Right-side Animated Domain Visual -->
+
+    <rect x="276" y="16" width="120" height="58" rx="9" fill="#f4efe6" stroke="#dfd6c7" stroke-width="1"/>
+    <circle class="w1" cx="336" cy="45" r="14" stroke="#2e6f4c" stroke-width="1.4" fill="none"/>
+    <circle class="w2" cx="336" cy="45" r="14" stroke="#1d6fb8" stroke-width="1.2" fill="none"/>
+    <circle class="w3" cx="336" cy="45" r="14" stroke="#2e6f4c" stroke-width="1" fill="none"/>
+    <circle cx="336" cy="45" r="8" fill="#f4efe6" stroke="#2e6f4c" stroke-width="1.8"/>
+    <text x="336" y="47.5" text-anchor="middle" class="mono" font-size="7" font-weight="700" fill="#2e6f4c">GO</text>
+    <circle cx="294" cy="30" r="3" fill="#1d6fb8"/>
+    <circle cx="378" cy="30" r="3" fill="#2e6f4c"/>
+    <circle cx="294" cy="60" r="3" fill="#2e6f4c"/>
+    <circle cx="378" cy="60" r="3" fill="#1d6fb8"/>
+    <line x1="297" y1="32" x2="328" y2="42" stroke="#1d6fb8" stroke-opacity="0.3" stroke-width="1"/>
+    <line x1="375" y1="32" x2="344" y2="42" stroke="#2e6f4c" stroke-opacity="0.3" stroke-width="1"/>
+    <line x1="297" y1="58" x2="328" y2="48" stroke="#2e6f4c" stroke-opacity="0.3" stroke-width="1"/>
+    <line x1="375" y1="58" x2="344" y2="48" stroke="#1d6fb8" stroke-opacity="0.3" stroke-width="1"/>
+    
+
+    <!-- Description -->
+    <text x="20" y="95" class="sans" font-size="11.6" fill="#525a65">Self-contained single Go binary with SQLite WAL, native</text>
+    <text x="20" y="112" class="sans" font-size="11.6" fill="#525a65">WebSockets, React 19 + IndexedDB two-tier cache, HMAC</text>
+    <text x="20" y="129" class="sans" font-size="11.6" fill="#525a65">anonymous rooms, and optional local Ollama / Groq AI.</text>
+
+    <!-- Bottom Tech Pills -->
+    <rect x="20" y="148" width="28" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="34.0" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">Go</text>
+    <rect x="54" y="148" width="79" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="93.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">SQLite WAL</text>
+    <rect x="139" y="148" width="79" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="178.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">WebSockets</text>
+    <rect x="224" y="148" width="66" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="257.0" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">React 19</text>
+    <rect x="296" y="148" width="28" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="310.0" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">AI</text>
+
+    <!-- Corner Link Arrow -->
+    <text x="392" y="163" text-anchor="end" class="sans" font-size="14" font-weight="600" fill="#2e6f4c" fill-opacity="0.85">&#8599;</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="411" height="183" rx="13" stroke="#dfd7ca" stroke-width="1"/>
+</svg>

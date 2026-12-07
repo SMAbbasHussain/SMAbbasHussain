@@ -1,0 +1,34 @@
+name: Update All-Repo Top Languages
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+jobs:
+  update:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Top Languages SVGs (all public + private repos)
+        if: ${{ secrets.METRICS_TOKEN != '' }}
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python scripts/generate_top_langs.py
+
+      - name: Commit updated SVGs if changed
+        if: ${{ secrets.METRICS_TOKEN != '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/top-langs-dark.svg assets/top-langs-light.svg
+          git diff --cached --quiet || (git commit -m "chore: refresh all-repo top languages SVGs" && git push)

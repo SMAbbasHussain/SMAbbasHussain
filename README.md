@@ -43,50 +43,73 @@
 
 ## Featured Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SMAbbasHussain/InkLink">InkLink</a> &nbsp;<sub>CRDT Collaborative Canvas</sub></h3>
-      Real-time multi-user whiteboard featuring CRDT state sync, offline-first Isar persistence, Node.js Socket.IO + Redis stream relay, Agora voice/chat RTC, Firebase Functions, Cloudflare R2, and WorkersAI generation.
-      <br /><br />
-      <code>Flutter</code> <code>Dart</code> <code>Node.js</code> <code>Redis</code> <code>Firebase</code> <code>Agora</code> <code>R2</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SMAbbasHussain/Reforge">Reforge</a> &nbsp;<sub>AI Composition Platform</sub></h3>
-      Turns natural-language specs into reviewed blueprints, extracts reusable OSS components via the TypeScript Compiler API, validates inside a hardened two-phase Docker sandbox, and self-heals failing builds with live previews.
-      <br /><br />
-      <code>Next.js 15</code> <code>FastAPI</code> <code>pgvector</code> <code>Redis</code> <code>Docker</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SMAbbasHussain/SyncWave">SyncWave</a> &nbsp;<sub>Local-First Real-Time Messaging · <a href="https://sync-wave-tan.vercel.app">Live</a></sub></h3>
-      Self-contained single Go binary with embedded SQLite (WAL), native WebSockets, React 19 + IndexedDB two-tier caching, privacy-isolated HMAC anonymous rooms, and optional local Ollama / Groq AI streaming.
-      <br /><br />
-      <code>Go</code> <code>SQLite WAL</code> <code>WebSockets</code> <code>React 19</code> <code>IndexedDB</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SMAbbasHussain/Android-Media-Player">Velo</a> &nbsp;<sub>Monochrome OLED Android Player</sub></h3>
-      Zero-bloat black-and-white cinema media player with precision scrubbing gestures, hardware-accelerated Media3/ExoPlayer decoding, subtitle &amp; audio DSP tuning, and a biometric private vault (100% Apache-2.0).
-      <br /><br />
-      <code>Kotlin</code> <code>Jetpack Compose</code> <code>AndroidX Media3</code> <code>Coil 3</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SMAbbasHussain/Video-Compressor">Compressor</a> &nbsp;<sub>Desktop Video Utility · <a href="https://github.com/SMAbbasHussain/Video-Compressor/releases">Release</a></sub></h3>
-      Local-first batch video encoder &amp; recursive resolution auditor supporting GPU hardware encoding (NVENC, QSV, AMF), parallel CPU segment encoding (AV1/HEVC/H.264), and safe in-place replacement.
-      <br /><br />
-      <code>Electron</code> <code>React</code> <code>TypeScript</code> <code>FFmpeg</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pulls?q=is%3Apr+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">Open-Source Contributions</a> &nbsp;<sub>Upstream PRs</sub></h3>
-      Merged Windows junction &amp; symlink fix in <a href="https://github.com/jackwener/OpenCLI/pull/2898"><b>OpenCLI</b></a>; active upstream engineering PRs across <a href="https://github.com/dagucloud/dagu/pull/4704"><b>dagu</b></a>, <a href="https://github.com/dolthub/go-mysql-server/pull/4298"><b>go-mysql-server</b></a>, <a href="https://github.com/fleetdm/fleet/pull/60965"><b>fleet</b></a>, <a href="https://github.com/asdf-vm/asdf/pull/2359"><b>asdf</b></a>, <a href="https://github.com/WhiskeySockets/Baileys/pull/2989"><b>Baileys</b></a>, and <a href="https://github.com/open-gsd/gsd-core/pull/7034"><b>gsd-core</b></a>.
-      <br /><br />
-      <code>Go</code> <code>TypeScript</code> <code>Python</code> <code>Systems &amp; CLI</code>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/SMAbbasHussain/InkLink">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/inklink-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/inklink-light.svg" />
+      <img alt="InkLink — CRDT Collaborative Canvas" src="./assets/cards/inklink-dark.svg" width="402" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/SMAbbasHussain/Reforge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/reforge-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/reforge-light.svg" />
+      <img alt="Reforge — AI Composition Platform" src="./assets/cards/reforge-dark.svg" width="402" />
+    </picture>
+  </a>
+
+  <br />
+
+  <a href="https://github.com/SMAbbasHussain/SyncWave">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/syncwave-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/syncwave-light.svg" />
+      <img alt="SyncWave — Local-First Real-Time Messaging" src="./assets/cards/syncwave-dark.svg" width="402" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/SMAbbasHussain/Android-Media-Player">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/velo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/velo-light.svg" />
+      <img alt="Velo — Monochrome OLED Android Media Player" src="./assets/cards/velo-dark.svg" width="402" />
+    </picture>
+  </a>
+
+  <br />
+
+  <a href="https://github.com/SMAbbasHussain/Video-Compressor">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/compressor-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/compressor-light.svg" />
+      <img alt="Compressor — Desktop Batch Video Compressor" src="./assets/cards/compressor-dark.svg" width="402" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/pulls?q=is%3Apr+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/oss-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/oss-light.svg" />
+      <img alt="Open-Source Contributions — Upstream PRs" src="./assets/cards/oss-dark.svg" width="402" />
+    </picture>
+  </a>
+
+  <br />
+  <sub>
+    <b>Quick Links:</b>
+    <a href="https://sync-wave-tan.vercel.app">SyncWave Live Demo</a> ·
+    <a href="https://github.com/SMAbbasHussain/Video-Compressor/releases">Compressor Windows Installer</a> ·
+    <a href="https://github.com/jackwener/OpenCLI/pull/2898">OpenCLI (Merged)</a> ·
+    <a href="https://github.com/dagucloud/dagu/pull/4704">dagu</a> ·
+    <a href="https://github.com/dolthub/go-mysql-server/pull/4298">go-mysql-server</a> ·
+    <a href="https://github.com/fleetdm/fleet/pull/60965">fleet</a> ·
+    <a href="https://github.com/asdf-vm/asdf/pull/2359">asdf</a> ·
+    <a href="https://github.com/WhiskeySockets/Baileys/pull/2989">Baileys</a> ·
+    <a href="https://github.com/open-gsd/gsd-core/pull/7034">gsd-core</a>
+  </sub>
+</div>
 
 <br />
 
@@ -193,19 +216,9 @@
   </picture>
   &nbsp;
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SMAbbasHussain&theme=github_dark&exclude=HTML%2CCSS%2CCMake%2CObjective-C%2CEJS&bg_color=0d1117&border_color=262c36&title_color=edc98f&text_color=c9d1d9&icon_color=d97757&chart_color=edc98f&animation=load"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SMAbbasHussain&theme=github&exclude=HTML%2CCSS%2CCMake%2CObjective-C%2CEJS&bg_color=fdfbf7&border_color=dfd7ca&title_color=8c541a&text_color=3a3f47&icon_color=c95b3c&chart_color=b56e22&animation=load"
-    />
-    <img
-      alt="Top Languages by Commit"
-      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SMAbbasHussain&theme=github_dark&exclude=HTML%2CCSS%2CCMake%2CObjective-C%2CEJS&bg_color=0d1117&border_color=262c36&title_color=edc98f&text_color=c9d1d9&icon_color=d97757&chart_color=edc98f&animation=load"
-      height="190"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg" />
+    <img alt="Top Languages across all repositories" src="./assets/top-langs-dark.svg" height="190" />
   </picture>
 
   <br /><br />
