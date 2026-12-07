@@ -46,24 +46,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/SMAbbasHussain/InkLink">InkLink</a> &nbsp;<sub>CRDT Collaborative Canvas</sub></h3>
+      Real-time multi-user whiteboard featuring CRDT state sync, offline-first Isar persistence, Node.js Socket.IO + Redis stream relay, Agora voice/chat RTC, Firebase Functions, Cloudflare R2, and WorkersAI generation.
+      <br /><br />
+      <code>Flutter</code> <code>Dart</code> <code>Node.js</code> <code>Redis</code> <code>Firebase</code> <code>Agora</code> <code>R2</code>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/SMAbbasHussain/Reforge">Reforge</a> &nbsp;<sub>AI Composition Platform</sub></h3>
       Turns natural-language specs into reviewed blueprints, extracts reusable OSS components via the TypeScript Compiler API, validates inside a hardened two-phase Docker sandbox, and self-heals failing builds with live previews.
       <br /><br />
       <code>Next.js 15</code> <code>FastAPI</code> <code>pgvector</code> <code>Redis</code> <code>Docker</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/SMAbbasHussain/SyncWave">SyncWave</a> &nbsp;<sub>Local-First Real-Time Messaging · <a href="https://sync-wave-tan.vercel.app">Live</a></sub></h3>
       Self-contained single Go binary with embedded SQLite (WAL), native WebSockets, React 19 + IndexedDB two-tier caching, privacy-isolated HMAC anonymous rooms, and optional local Ollama / Groq AI streaming.
       <br /><br />
       <code>Go</code> <code>SQLite WAL</code> <code>WebSockets</code> <code>React 19</code> <code>IndexedDB</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SMAbbasHussain/InkLink">InkLink</a> &nbsp;<sub>CRDT Collaborative Canvas</sub></h3>
-      Real-time multi-user whiteboard featuring CRDT state sync, offline-first Isar persistence, Node.js Socket.IO + Redis stream relay, Agora voice/chat RTC, Firebase Functions, Cloudflare R2, and WorkersAI generation.
-      <br /><br />
-      <code>Flutter</code> <code>Dart</code> <code>Node.js</code> <code>Redis</code> <code>Firebase</code> <code>Agora</code> <code>R2</code>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/SMAbbasHussain/Android-Media-Player">Velo</a> &nbsp;<sub>Monochrome OLED Android Player</sub></h3>
@@ -98,12 +98,12 @@
     <td width="24%"><b>Languages</b></td>
     <td width="76%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Ccpp&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Ccpp&theme=light" />
-        <img alt="TypeScript, JavaScript, Go, Python, Kotlin, Dart, C++" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Ccpp&theme=dark" height="38" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Clua%2Ccpp&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Clua%2Ccpp&theme=light" />
+        <img alt="TypeScript, JavaScript, Go, Python, Kotlin, Dart, Lua, C++" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Clua%2Ccpp&theme=dark" height="38" />
       </picture>
       <br />
-      <sub>TypeScript · JavaScript · Go · Python · Kotlin · Dart · C++</sub>
+      <sub>TypeScript · JavaScript · Go · Python · Kotlin · Dart · Lua · C++</sub>
     </td>
   </tr>
   <tr>
@@ -115,19 +115,31 @@
         <img alt="Flutter, React, Next.js, Tailwind CSS, Electron, Android" src="https://skillicons.dev/icons?i=flutter%2Creact%2Cnextjs%2Ctailwind%2Celectron%2Candroidstudio&theme=dark" height="38" />
       </picture>
       <br />
-      <sub>Flutter · React 19 · Next.js 15 · Tailwind CSS · Electron · Jetpack Compose / Media3</sub>
+      <sub>Flutter · React 19 · Next.js 15 · Tailwind CSS · Electron · Jetpack Compose / Media3 · Isar</sub>
     </td>
   </tr>
   <tr>
-    <td><b>Backend, Data &amp; Infra</b></td>
+    <td><b>Backend &amp; Data</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase%2Cdocker%2Ccloudflare&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase%2Cdocker%2Ccloudflare&theme=light" />
-        <img alt="Node.js, FastAPI, PostgreSQL, SQLite, Redis, Firebase, Docker, Cloudflare" src="https://skillicons.dev/icons?i=nodejs%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase%2Cdocker%2Ccloudflare&theme=dark" height="38" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase&theme=light" />
+        <img alt="Node.js, Express, FastAPI, PostgreSQL, SQLite, Redis, Firebase" src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase&theme=dark" height="38" />
       </picture>
       <br />
-      <sub>Node.js · FastAPI · PostgreSQL / pgvector · SQLite WAL · Redis · Firebase · Docker · Cloudflare R2</sub>
+      <sub>Node.js · Express · FastAPI · PostgreSQL / pgvector · SQLite WAL · Redis / Upstash (Lua &amp; Pub/Sub) · Firestore</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud, Infra &amp; Real-Time</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Ccloudflare%2Cgcp%2Cvercel%2Cgithubactions%2Clinux&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Ccloudflare%2Cgcp%2Cvercel%2Cgithubactions%2Clinux&theme=light" />
+        <img alt="Docker, Cloudflare, Google Cloud, Vercel, GitHub Actions, Linux" src="https://skillicons.dev/icons?i=docker%2Ccloudflare%2Cgcp%2Cvercel%2Cgithubactions%2Clinux&theme=dark" height="38" />
+      </picture>
+      <br />
+      <sub>Docker · Cloudflare R2 · GCP (KMS / Functions) · Oracle Cloud · Render · Caddy · Vercel · GitHub Actions · Agora RTC · Algolia · Olm E2EE</sub>
     </td>
   </tr>
 </table>
