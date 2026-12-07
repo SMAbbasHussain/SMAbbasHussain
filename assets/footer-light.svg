@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="58" viewBox="0 0 900 58" fill="none" role="img" aria-label="Footer divider">
+  <defs>
+    <linearGradient id="waveLineL" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b56e22" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#b56e22" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#c95b3c" stop-opacity="0.6"/>
+      <stop offset="72%" stop-color="#2e6f4c" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#2e6f4c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shimmerL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b56e22" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#b56e22" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#c95b3c" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .pulse { stroke-dasharray: 85 820; animation: travel 6s linear infinite; }
+      @keyframes travel {
+        from { stroke-dashoffset: 905; }
+        to { stroke-dashoffset: -90; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation: none; stroke-opacity: 0; }
+      }
+    </style>
+  </defs>
+  <path d="M 20 18 Q 225 4 450 18 T 880 18" stroke="url(#waveLineL)" stroke-width="1.4" fill="none"/>
+  <path class="pulse" d="M 20 18 Q 225 4 450 18 T 880 18" stroke="url(#shimmerL)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <text x="450" y="44" text-anchor="middle" class="mono" font-size="11" letter-spacing="0.4" fill="#57606a">Engineered for speed, offline-first resilience &amp; clean architecture.</text>
+</svg>
