@@ -31,11 +31,11 @@
   </a>
   &nbsp;
   <a href="mailto:abbashussain4359@gmail.com">
-    <img src="https://img.shields.io/badge/Email-abbashussain4359%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=d97757&labelColor=0d1117" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Direct-161b22?style=for-the-badge&logo=gmail&logoColor=d97757&labelColor=0d1117" alt="Email Abbas Hussain" />
   </a>
   &nbsp;
   <a href="https://github.com/pulls?q=is%3Apr+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">
-    <img src="https://img.shields.io/badge/Open_Source-Upstream_PRs-161b22?style=for-the-badge&logo=github&logoColor=9bc5aa&labelColor=0d1117" alt="Upstream Open Source PRs" />
+    <img src="https://img.shields.io/badge/Open_Source-PRs-161b22?style=for-the-badge&logo=github&logoColor=9bc5aa&labelColor=0d1117" alt="Upstream Open Source PRs" />
   </a>
 </div>
 
@@ -49,7 +49,7 @@
       <h3><a href="https://github.com/SMAbbasHussain/Reforge">Reforge</a> &nbsp;<sub>AI Composition Platform</sub></h3>
       Turns natural-language specs into reviewed blueprints, extracts reusable OSS components via the TypeScript Compiler API, validates inside a hardened two-phase Docker sandbox, and self-heals failing builds with live previews.
       <br /><br />
-      <code>Next.js 15</code> <code>React 19</code> <code>FastAPI</code> <code>PostgreSQL/pgvector</code> <code>Redis</code> <code>Docker</code>
+      <code>Next.js 15</code> <code>FastAPI</code> <code>pgvector</code> <code>Redis</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/SMAbbasHussain/SyncWave">SyncWave</a> &nbsp;<sub>Local-First Real-Time Messaging · <a href="https://sync-wave-tan.vercel.app">Live</a></sub></h3>
@@ -92,15 +92,18 @@
 
 ## Tech Stack
 
+<div align="center">
 <table>
   <tr>
-    <td width="26%"><b>Languages</b></td>
-    <td>
+    <td width="24%"><b>Languages</b></td>
+    <td width="76%">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Ccpp&theme=dark" />
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Ccpp&theme=light" />
-        <img alt="TypeScript, JavaScript, Go, Python, Kotlin, Dart, C++" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Ccpp&theme=dark" height="40" />
+        <img alt="TypeScript, JavaScript, Go, Python, Kotlin, Dart, C++" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Ccpp&theme=dark" height="38" />
       </picture>
+      <br />
+      <sub>TypeScript · JavaScript · Go · Python · Kotlin · Dart · C++</sub>
     </td>
   </tr>
   <tr>
@@ -109,8 +112,10 @@
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Creact%2Cnextjs%2Ctailwind%2Celectron%2Candroidstudio&theme=dark" />
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter%2Creact%2Cnextjs%2Ctailwind%2Celectron%2Candroidstudio&theme=light" />
-        <img alt="Flutter, React, Next.js, Tailwind CSS, Electron, Android" src="https://skillicons.dev/icons?i=flutter%2Creact%2Cnextjs%2Ctailwind%2Celectron%2Candroidstudio&theme=dark" height="40" />
+        <img alt="Flutter, React, Next.js, Tailwind CSS, Electron, Android" src="https://skillicons.dev/icons?i=flutter%2Creact%2Cnextjs%2Ctailwind%2Celectron%2Candroidstudio&theme=dark" height="38" />
       </picture>
+      <br />
+      <sub>Flutter · React 19 · Next.js 15 · Tailwind CSS · Electron · Jetpack Compose / Media3</sub>
     </td>
   </tr>
   <tr>
@@ -119,11 +124,14 @@
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase%2Cdocker%2Ccloudflare&theme=dark" />
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase%2Cdocker%2Ccloudflare&theme=light" />
-        <img alt="Node.js, FastAPI, PostgreSQL, SQLite, Redis, Firebase, Docker, Cloudflare" src="https://skillicons.dev/icons?i=nodejs%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase%2Cdocker%2Ccloudflare&theme=dark" height="40" />
+        <img alt="Node.js, FastAPI, PostgreSQL, SQLite, Redis, Firebase, Docker, Cloudflare" src="https://skillicons.dev/icons?i=nodejs%2Cfastapi%2Cpostgres%2Csqlite%2Credis%2Cfirebase%2Cdocker%2Ccloudflare&theme=dark" height="38" />
       </picture>
+      <br />
+      <sub>Node.js · FastAPI · PostgreSQL / pgvector · SQLite WAL · Redis · Firebase · Docker · Cloudflare R2</sub>
     </td>
   </tr>
 </table>
+</div>
 
 <br />
 
