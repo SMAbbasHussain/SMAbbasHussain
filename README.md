@@ -139,7 +139,7 @@
         <img alt="Docker, Cloudflare, Google Cloud, Vercel, GitHub Actions, Linux" src="https://skillicons.dev/icons?i=docker%2Ccloudflare%2Cgcp%2Cvercel%2Cgithubactions%2Clinux&theme=dark" height="38" />
       </picture>
       <br />
-      <sub>Docker · Cloudflare R2 · GCP (KMS / Functions) · Oracle Cloud · Render · Caddy · Vercel · GitHub Actions · Agora RTC · Algolia · Olm E2EE</sub>
+      <sub>Docker · Cloudflare R2 · GCP KMS · Oracle Cloud · Render · Caddy · Vercel · GitHub Actions · Agora RTC · Algolia · Olm E2EE</sub>
     </td>
   </tr>
 </table>
