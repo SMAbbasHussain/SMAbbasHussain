@@ -30,13 +30,16 @@
     <img src="https://img.shields.io/badge/Portfolio-abbashussain.vercel.app-161b22?style=for-the-badge&logo=vercel&logoColor=edc98f&labelColor=0d1117" alt="Portfolio" />
   </a>
   &nbsp;
-  <a href="mailto:abbashussain4359@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Direct-161b22?style=for-the-badge&logo=gmail&logoColor=d97757&labelColor=0d1117" alt="Email Abbas Hussain" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abbashussain4359@gmail.com">
+    <img src="https://img.shields.io/badge/abbashussain4359%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=d97757" alt="Email abbashussain4359@gmail.com" />
   </a>
   &nbsp;
   <a href="https://github.com/pulls?q=is%3Apr+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">
     <img src="https://img.shields.io/badge/Open_Source-PRs-161b22?style=for-the-badge&logo=github&logoColor=9bc5aa&labelColor=0d1117" alt="Upstream Open Source PRs" />
   </a>
+
+  <br />
+  <sub>Reach me directly at <a href="mailto:abbashussain4359@gmail.com"><code>abbashussain4359@gmail.com</code></a></sub>
 </div>
 
 <br />
