@@ -105,7 +105,7 @@
     <a href="https://sync-wave-tan.vercel.app">SyncWave Live Demo</a> ·
     <a href="https://github.com/SMAbbasHussain/Video-Compressor/releases">Compressor Windows Installer</a> ·
     <!-- OSS_LINKS_START -->
-    <b>Merged:</b> <a href="https://github.com/jackwener/OpenCLI/pull/2898"><b>OpenCLI</b></a>, <a href="https://github.com/unocss/unocss/pull/5527"><b>UnoCSS</b></a>, <a href="https://github.com/neilotoole/sq/pull/1578"><b>sq</b></a> · <b>Active PRs:</b> <a href="https://github.com/asdf-vm/asdf/pull/2359">asdf</a>, <a href="https://github.com/benbjohnson/litestream/pull/1684">Litestream</a>, <a href="https://github.com/shikijs/shiki/pull/1366">Shiki</a>, <a href="https://github.com/swaggo/swag/pull/2243">swag</a>, <a href="https://github.com/open-gsd/gsd-core/pull/7034">gsd-core</a> (<a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">+11 more</a>)
+    <b>Merged:</b> <a href="https://github.com/jackwener/OpenCLI/pull/2898"><b>OpenCLI</b></a>, <a href="https://github.com/unocss/unocss/pull/5527"><b>UnoCSS</b></a>, <a href="https://github.com/dagucloud/dagu/pull/4704"><b>dagu</b></a>, <a href="https://github.com/neilotoole/sq/pull/1578"><b>sq</b></a> · <b>Active PRs:</b> <a href="https://github.com/asdf-vm/asdf/pull/2359">asdf</a>, <a href="https://github.com/benbjohnson/litestream/pull/1684">Litestream</a>, <a href="https://github.com/shikijs/shiki/pull/1366">Shiki</a>, <a href="https://github.com/swaggo/swag/pull/2243">swag</a>, <a href="https://github.com/open-gsd/gsd-core/pull/7034">gsd-core</a> (<a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">+7 more</a>)
     <!-- OSS_LINKS_END -->
   </sub>
 </div>
