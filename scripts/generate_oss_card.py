@@ -30,6 +30,11 @@ PRETTY_NAMES = {
     "baileys": "Baileys",
     "babel": "Babel",
     "tsed": "Ts.ED",
+    "pipenv": "Pipenv",
+    "ironrdp": "IronRDP",
+    "mermaid": "Mermaid",
+    "prism": "Prism",
+    "minijinja": "MiniJinja",
 }
 
 GRAPHQL_QUERY = """
@@ -161,11 +166,15 @@ def wrap_three_lines(text: str, max_len: int = 56) -> list[str]:
             lines.append("")
         return lines
 
-    # Truncate cleanly to 3 lines
+    # Truncate cleanly to 3 lines without dangling "&" or duplicate "& more."
     third = lines[2]
     while len(third) > max_len - 8:
-        third = third.rsplit(" ", 1)[0].rstrip(",;.")
-    lines = lines[:2] + [f"{third.rstrip(',;.')} & more."]
+        parts = third.rsplit(" ", 1)
+        if len(parts) < 2:
+            break
+        third = parts[0]
+    third = re.sub(r"(\s*&\s*more\.?|\s*&\s*|\s+and\s*|[,;.\s]+)+$", "", third).strip()
+    lines = lines[:2] + [f"{third} & more."]
     return lines
 
 
@@ -191,7 +200,7 @@ def build_description_lines(merged: list[dict], opened: list[dict]) -> list[str]
         parts.append(f"Merged upstream PRs in {join_names(m_names, 5)}.")
     if open_repos:
         o_names = [r["display"] for r in open_repos]
-        parts.append(f"Active PRs across {join_names(o_names, 6)} (Go, TS & Py).")
+        parts.append(f"Active PRs across {join_names(o_names, 7)}.")
 
     full_text = " ".join(parts) if parts else "Contributing bug fixes & features to open-source tools."
     return wrap_three_lines(full_text, max_len=56)
@@ -226,7 +235,7 @@ def render_oss_svg(merged: list[dict], opened: list[dict], mode: str) -> str:
 
     kicker_w = int(len(kicker) * 5.9 + 28)
     lines = build_description_lines(merged, opened)
-    tags = ["Go", "TypeScript", "Python", "Systems", "CLI"]
+    tags = ["Rust", "Go", "TypeScript", "Python", "CLI"]
 
     desc_svg = [
         f'    <text x="20" y="{95 + i * 17}" class="sans" font-size="11.6" fill="{body_col}">{escape(line)}</text>'

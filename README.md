@@ -12,15 +12,15 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1400&color=EDC98F&center=true&vCenter=true&width=640&height=34&lines=Real-time+CRDTs%2C+WebSockets+%26+single-binary+Go+servers;AI+code+composition+%26+hardened+Docker+sandboxes;Offline-first+mobile+%26+native+Android+media+engineering;Local-first+desktop+tooling+with+Electron+%26+FFmpeg"
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1400&color=EDC98F&center=true&vCenter=true&width=640&height=34&lines=Pure-Rust+GPU+video+tooling+with+iced%2C+wgpu+%26+WGSL;Single-binary+Go+servers%2C+WebSockets+%26+local-first+apps;AI+code+composition+%26+hardened+Docker+sandboxes;Native+Android+media+players+%26+Electron+FFmpeg+tools"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1400&color=8C541A&center=true&vCenter=true&width=640&height=34&lines=Real-time+CRDTs%2C+WebSockets+%26+single-binary+Go+servers;AI+code+composition+%26+hardened+Docker+sandboxes;Offline-first+mobile+%26+native+Android+media+engineering;Local-first+desktop+tooling+with+Electron+%26+FFmpeg"
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1400&color=8C541A&center=true&vCenter=true&width=640&height=34&lines=Pure-Rust+GPU+video+tooling+with+iced%2C+wgpu+%26+WGSL;Single-binary+Go+servers%2C+WebSockets+%26+local-first+apps;AI+code+composition+%26+hardened+Docker+sandboxes;Native+Android+media+players+%26+Electron+FFmpeg+tools"
     />
     <img
       alt="Engineering focus areas"
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1400&color=EDC98F&center=true&vCenter=true&width=640&height=34&lines=Real-time+CRDTs%2C+WebSockets+%26+single-binary+Go+servers;AI+code+composition+%26+hardened+Docker+sandboxes;Offline-first+mobile+%26+native+Android+media+engineering;Local-first+desktop+tooling+with+Electron+%26+FFmpeg"
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1400&color=EDC98F&center=true&vCenter=true&width=640&height=34&lines=Pure-Rust+GPU+video+tooling+with+iced%2C+wgpu+%26+WGSL;Single-binary+Go+servers%2C+WebSockets+%26+local-first+apps;AI+code+composition+%26+hardened+Docker+sandboxes;Native+Android+media+players+%26+Electron+FFmpeg+tools"
     />
   </picture>
 
@@ -47,11 +47,11 @@
 ## Featured Work
 
 <div align="center">
-  <a href="https://github.com/SMAbbasHussain/InkLink">
+  <a href="https://github.com/SMAbbasHussain/snipmux">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/inklink-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/inklink-light.svg" />
-      <img alt="InkLink — CRDT Collaborative Canvas" src="./assets/cards/inklink-dark.svg" width="402" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/snipmux-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/snipmux-light.svg" />
+      <img alt="SnipMux — Pure-Rust GPU Lossless Video Trimmer" src="./assets/cards/snipmux-dark.svg" width="402" />
     </picture>
   </a>
   &nbsp;
@@ -105,7 +105,7 @@
     <a href="https://sync-wave-tan.vercel.app">SyncWave Live Demo</a> ·
     <a href="https://github.com/SMAbbasHussain/Video-Compressor/releases">Compressor Windows Installer</a> ·
     <!-- OSS_LINKS_START -->
-    <b>Merged:</b> <a href="https://github.com/jackwener/OpenCLI/pull/2898"><b>OpenCLI</b></a>, <a href="https://github.com/pypa/pipenv/pull/6885"><b>pipenv</b></a>, <a href="https://github.com/unocss/unocss/pull/5527"><b>UnoCSS</b></a>, <a href="https://github.com/open-gsd/gsd-core/pull/7034"><b>gsd-core</b></a>, <a href="https://github.com/dagucloud/dagu/pull/4704"><b>dagu</b></a>, <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">+3 more</a> · <b>Active PRs:</b> <a href="https://github.com/asdf-vm/asdf/pull/2359">asdf</a>, <a href="https://github.com/benbjohnson/litestream/pull/1684">Litestream</a>, <a href="https://github.com/shikijs/shiki/pull/1366">Shiki</a>, <a href="https://github.com/swaggo/swag/pull/2243">swag</a>, <a href="https://github.com/meta/stylex/pull/2113">StyleX</a> (<a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">+13 more</a>)
+    <b>Merged:</b> <a href="https://github.com/jackwener/OpenCLI/pull/2898"><b>OpenCLI</b></a>, <a href="https://github.com/pypa/pipenv/pull/6885"><b>Pipenv</b></a>, <a href="https://github.com/unocss/unocss/pull/5527"><b>UnoCSS</b></a>, <a href="https://github.com/open-gsd/gsd-core/pull/7034"><b>gsd-core</b></a>, <a href="https://github.com/dagucloud/dagu/pull/4704"><b>dagu</b></a>, <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">+3 more</a> · <b>Active PRs:</b> <a href="https://github.com/mermaid-js/mermaid/pull/9330">Mermaid</a>, <a href="https://github.com/asdf-vm/asdf/pull/2359">asdf</a>, <a href="https://github.com/benbjohnson/litestream/pull/1684">Litestream</a>, <a href="https://github.com/shikijs/shiki/pull/1366">Shiki</a>, <a href="https://github.com/PrismJS/prism/pull/4272">Prism</a> (<a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">+15 more</a>)
     <!-- OSS_LINKS_END -->
   </sub>
 </div>
@@ -120,12 +120,12 @@
     <td width="24%"><b>Languages</b></td>
     <td width="76%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Clua%2Ccpp&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Clua%2Ccpp&theme=light" />
-        <img alt="TypeScript, JavaScript, Go, Python, Kotlin, Dart, Lua, C++" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Clua%2Ccpp&theme=dark" height="38" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Clua%2Ccpp&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Clua%2Ccpp&theme=light" />
+        <img alt="Rust, TypeScript, JavaScript, Go, Python, Kotlin, Dart, Lua, C++" src="https://skillicons.dev/icons?i=rust%2Cts%2Cjs%2Cgo%2Cpy%2Ckotlin%2Cdart%2Clua%2Ccpp&theme=dark" height="38" />
       </picture>
       <br />
-      <sub>TypeScript · JavaScript · Go · Python · Kotlin · Dart · Lua · C++</sub>
+      <sub>Rust · TypeScript · JavaScript · Go · Python · Kotlin · Dart · Lua · C++</sub>
     </td>
   </tr>
   <tr>
@@ -137,7 +137,7 @@
         <img alt="Flutter, React, Next.js, Tailwind CSS, Electron, Android" src="https://skillicons.dev/icons?i=flutter%2Creact%2Cnextjs%2Ctailwind%2Celectron%2Candroidstudio&theme=dark" height="38" />
       </picture>
       <br />
-      <sub>Flutter · React 19 · Next.js 15 · Tailwind CSS · Electron · Jetpack Compose / Media3 · Isar</sub>
+      <sub>Flutter · React 19 · Next.js 15 · Tailwind · Electron · iced / wgpu · Compose / Media3 · Isar</sub>
     </td>
   </tr>
   <tr>

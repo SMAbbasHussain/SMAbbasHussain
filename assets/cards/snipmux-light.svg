@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="184" viewBox="0 0 412 184" fill="none" role="img" aria-label="SnipMux — FLAGSHIP · RUST + WGPU">
+  <defs>
+    <linearGradient id="bg_snipmux_light" x1="0" y1="0" x2="412" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="100%" stop-color="#f5efe4"/>
+    </linearGradient>
+    <radialGradient id="glow_snipmux_light" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#b56e22" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#fdfbf7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top_snipmux_light" x1="20" y1="0" x2="210" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b56e22" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#c95b3c" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#b56e22" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip_snipmux_light">
+      <rect x="0.5" y="0.5" width="411" height="183" rx="13"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .live-dot { animation: blink 2.2s ease-in-out infinite; }
+      .playhead { animation: scrub 3.8s ease-in-out infinite; }
+      .cut-glow { animation: cutPulse 3.8s ease-in-out infinite; }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes scrub {
+        0%, 10% { transform: translateX(0px); }
+        50%, 60% { transform: translateX(52px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes cutPulse {
+        0%, 100% { stroke-opacity: 0.55; }
+        50% { stroke-opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip_snipmux_light)">
+    <rect x="0.5" y="0.5" width="411" height="183" rx="13" fill="url(#bg_snipmux_light)"/>
+    <rect x="0" y="0" width="412" height="184" fill="url(#glow_snipmux_light)"/>
+    <rect x="20" y="1" width="170" height="2" rx="1" fill="url(#top_snipmux_light)"/>
+
+    <!-- Top-left Kicker Pill -->
+    <rect x="20" y="18" width="157" height="21" rx="10.5" fill="#ffffff" stroke="#e2d9cb" stroke-width="1"/>
+    <circle class="live-dot" cx="31" cy="28.5" r="3" fill="#b56e22"/>
+    <text x="40" y="31.5" class="mono" font-size="8.6" font-weight="600" letter-spacing="0.55" fill="#b56e22">FLAGSHIP · RUST + WGPU</text>
+
+    <!-- Title -->
+    <text x="20" y="66" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#17191f">SnipMux</text>
+
+    <!-- Right-side Animated GPU Timeline & Smart-Cut Visual -->
+    <rect x="276" y="16" width="120" height="58" rx="9" fill="#f4efe6" stroke="#dfd6c7" stroke-width="1"/>
+    <text x="284" y="26.5" class="mono" font-size="7" font-weight="700" fill="#b56e22">0.22ms</text>
+    <text x="388" y="26.5" text-anchor="end" class="mono" font-size="7" fill="#2e6f4c">WGPU · 0% IDLE</text>
+
+    <!-- Highlighted Smart-Cut Window -->
+    <rect class="cut-glow" x="302" y="32" width="60" height="28" rx="4" fill="#b56e22" fill-opacity="0.09" stroke="#b56e22" stroke-width="1.2"/>
+
+    <!-- Audio PeakPyramid Waveform -->
+    <rect x="285.0" y="42.5" width="3.2" height="7" rx="1.6" fill="#d8cfc0" fill-opacity="0.7"/>
+    <rect x="291.5" y="40.5" width="3.2" height="11" rx="1.6" fill="#d8cfc0" fill-opacity="0.7"/>
+    <rect x="298.0" y="42.0" width="3.2" height="8" rx="1.6" fill="#d8cfc0" fill-opacity="0.7"/>
+    <rect x="304.5" y="38.5" width="3.2" height="15" rx="1.6" fill="#b56e22" fill-opacity="0.92"/>
+    <rect x="311.0" y="36.0" width="3.2" height="20" rx="1.6" fill="#b56e22" fill-opacity="0.92"/>
+    <rect x="317.5" y="39.0" width="3.2" height="14" rx="1.6" fill="#b56e22" fill-opacity="0.92"/>
+    <rect x="324.0" y="35.0" width="3.2" height="22" rx="1.6" fill="#b56e22" fill-opacity="0.92"/>
+    <rect x="330.5" y="37.0" width="3.2" height="18" rx="1.6" fill="#b56e22" fill-opacity="0.92"/>
+    <rect x="337.0" y="40.0" width="3.2" height="12" rx="1.6" fill="#b56e22" fill-opacity="0.92"/>
+    <rect x="343.5" y="35.5" width="3.2" height="21" rx="1.6" fill="#b56e22" fill-opacity="0.92"/>
+    <rect x="350.0" y="38.0" width="3.2" height="16" rx="1.6" fill="#b56e22" fill-opacity="0.92"/>
+    <rect x="356.5" y="39.5" width="3.2" height="13" rx="1.6" fill="#b56e22" fill-opacity="0.92"/>
+    <rect x="363.0" y="42.0" width="3.2" height="8" rx="1.6" fill="#d8cfc0" fill-opacity="0.7"/>
+    <rect x="369.5" y="41.0" width="3.2" height="10" rx="1.6" fill="#d8cfc0" fill-opacity="0.7"/>
+    <rect x="376.0" y="43.0" width="3.2" height="6" rx="1.6" fill="#d8cfc0" fill-opacity="0.7"/>
+    <rect x="382.5" y="41.5" width="3.2" height="9" rx="1.6" fill="#d8cfc0" fill-opacity="0.7"/>
+
+    <!-- Subtitle Cue Lane -->
+    <rect x="285" y="64" width="26" height="4" rx="2" fill="#2e6f4c" fill-opacity="0.45"/>
+    <rect x="315" y="64" width="38" height="4" rx="2" fill="#2e6f4c" fill-opacity="0.85"/>
+    <rect x="357" y="64" width="30" height="4" rx="2" fill="#2e6f4c" fill-opacity="0.45"/>
+
+    <!-- Animated Playhead -->
+    <g class="playhead">
+      <line x1="306" y1="30" x2="306" y2="69" stroke="#c95b3c" stroke-width="1.6" stroke-linecap="round"/>
+      <polygon points="302.5,29 309.5,29 306,33.5" fill="#c95b3c"/>
+    </g>
+
+    <!-- Description -->
+    <text x="20" y="95" class="sans" font-size="11.6" fill="#525a65">Pure-Rust, zero-Electron GPU lossless video trimmer &amp;</text>
+    <text x="20" y="112" class="sans" font-size="11.6" fill="#525a65">Smart Cutter (15.3 MB binary, 0.22 ms MP4 indexing,</text>
+    <text x="20" y="129" class="sans" font-size="11.6" fill="#525a65">WGSL YUV420p shaders, 0% idle CPU &amp; offline Whisper).</text>
+
+    <!-- Bottom Tech Pills -->
+    <rect x="20" y="148" width="41" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="40.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">Rust</text>
+    <rect x="67" y="148" width="41" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="87.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">wgpu</text>
+    <rect x="114" y="148" width="41" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="134.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">WGSL</text>
+    <rect x="161" y="148" width="41" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="181.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">iced</text>
+    <rect x="208" y="148" width="53" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="234.5" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">FFmpeg</text>
+    <rect x="267" y="148" width="60" height="21" rx="6" fill="#f4ede2" stroke="#e0d6c6" stroke-width="1"/><text x="297.0" y="162" text-anchor="middle" class="mono" font-size="9.6" font-weight="500" fill="#3a3f47">Whisper</text>
+
+    <!-- Corner Link Arrow -->
+    <text x="392" y="163" text-anchor="end" class="sans" font-size="14" font-weight="600" fill="#b56e22" fill-opacity="0.85">&#8599;</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="411" height="183" rx="13" stroke="#dfd7ca" stroke-width="1"/>
+</svg>

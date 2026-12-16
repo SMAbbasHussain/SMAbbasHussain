@@ -147,7 +147,7 @@ def fetch_language_totals(token: str) -> tuple[list[tuple[str, float]], int]:
     if grand_total == 0:
         raise RuntimeError("No language byte data found across repositories")
 
-    top = totals.most_common(6)
+    top = totals.most_common(7)
     shares = [(lang, size / grand_total * 100.0) for lang, size in top]
     return shares, repo_count
 
@@ -188,21 +188,21 @@ def render_svg(shares: list[tuple[str, float]], repo_count: int, mode: str) -> s
         cum_len += (pct / ring_sum) * circ
 
     rows = []
-    start_y = 66
-    step_y = 22
+    start_y = 58
+    step_y = 20
     bar_max = 152.0
     for idx, (lang, pct) in enumerate(shares):
         y = start_y + idx * step_y
         col = colors.get(lang, colors["Other"])
         bar_w = max(4.0, (pct / shares[0][1]) * bar_max)
-        delay = 0.08 + idx * 0.07
+        delay = 0.08 + idx * 0.06
         rows.append(
             f'  <g class="row" style="animation-delay:{delay:.2f}s">'
-            f'<circle cx="24" cy="{y - 3.5:.1f}" r="3.6" fill="{col}"/>'
-            f'<text x="34" y="{y}" class="sans" font-size="11.5" font-weight="500" fill="{text_col}">{lang}</text>'
-            f'<text x="184" y="{y}" text-anchor="end" class="mono" font-size="10.5" fill="{muted_col}">{pct:.1f}%</text>'
-            f'<rect x="34" y="{y + 4.5:.1f}" width="{bar_max:.0f}" height="2.6" rx="1.3" fill="{track_col}"/>'
-            f'<rect class="bar" x="34" y="{y + 4.5:.1f}" width="{bar_w:.1f}" height="2.6" rx="1.3" fill="{col}" style="animation-delay:{delay + 0.15:.2f}s"/>'
+            f'<circle cx="24" cy="{y - 3.2:.1f}" r="3.4" fill="{col}"/>'
+            f'<text x="34" y="{y}" class="sans" font-size="11" font-weight="500" fill="{text_col}">{lang}</text>'
+            f'<text x="184" y="{y}" text-anchor="end" class="mono" font-size="10" fill="{muted_col}">{pct:.1f}%</text>'
+            f'<rect x="34" y="{y + 4.0:.1f}" width="{bar_max:.0f}" height="2.4" rx="1.2" fill="{track_col}"/>'
+            f'<rect class="bar" x="34" y="{y + 4.0:.1f}" width="{bar_w:.1f}" height="2.4" rx="1.2" fill="{col}" style="animation-delay:{delay + 0.14:.2f}s"/>'
             f"</g>"
         )
 
