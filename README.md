@@ -47,63 +47,38 @@
 ## Featured Work
 
 <div align="center">
-  <a href="https://github.com/SMAbbasHussain/snipmux">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/snipmux-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/snipmux-light.svg" />
-      <img alt="SnipMux — Pure-Rust GPU Lossless Video Trimmer" src="./assets/cards/snipmux-dark.svg" width="402" />
-    </picture>
-  </a>
+  <a href="https://smabbashussain.github.io/SMAbbasHussain/riv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/riv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/riv-light.svg" /><img alt="Riv — Encrypted Real-Time Social, Voice &amp; Multiplayer Games" src="./assets/cards/riv-dark.svg" width="402" /></picture></a>
   &nbsp;
-  <a href="https://github.com/SMAbbasHussain/Reforge">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/reforge-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/reforge-light.svg" />
-      <img alt="Reforge — AI Composition Platform" src="./assets/cards/reforge-dark.svg" width="402" />
-    </picture>
-  </a>
+  <a href="https://inklink.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/inklink-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/inklink-light.svg" /><img alt="InkLink — CRDT Collaborative Canvas &amp; Voice Studio" src="./assets/cards/inklink-dark.svg" width="402" /></picture></a>
 
   <br />
 
-  <a href="https://github.com/SMAbbasHussain/SyncWave">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/syncwave-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/syncwave-light.svg" />
-      <img alt="SyncWave — Local-First Real-Time Messaging" src="./assets/cards/syncwave-dark.svg" width="402" />
-    </picture>
-  </a>
+  <a href="https://github.com/SMAbbasHussain/snipmux"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/snipmux-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/snipmux-light.svg" /><img alt="SnipMux — Pure-Rust GPU Lossless Video Trimmer" src="./assets/cards/snipmux-dark.svg" width="402" /></picture></a>
   &nbsp;
-  <a href="https://github.com/SMAbbasHussain/Android-Media-Player">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/velo-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/velo-light.svg" />
-      <img alt="Velo — Monochrome OLED Android Media Player" src="./assets/cards/velo-dark.svg" width="402" />
-    </picture>
-  </a>
+  <a href="https://github.com/SMAbbasHussain/Reforge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/reforge-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/reforge-light.svg" /><img alt="Reforge — AI Composition Platform" src="./assets/cards/reforge-dark.svg" width="402" /></picture></a>
 
   <br />
 
-  <a href="https://github.com/SMAbbasHussain/Video-Compressor">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/compressor-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/compressor-light.svg" />
-      <img alt="Compressor — Desktop Batch Video Compressor" src="./assets/cards/compressor-dark.svg" width="402" />
-    </picture>
-  </a>
+  <a href="https://github.com/SMAbbasHussain/SyncWave"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/syncwave-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/syncwave-light.svg" /><img alt="SyncWave — Local-First Real-Time Messaging" src="./assets/cards/syncwave-dark.svg" width="402" /></picture></a>
   &nbsp;
-  <a href="https://github.com/pulls?q=is%3Apr+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/oss-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/oss-light.svg" />
-      <img alt="Open-Source Contributions — Upstream PRs" src="./assets/cards/oss-dark.svg" width="402" />
-    </picture>
-  </a>
+  <a href="https://github.com/SMAbbasHussain/Android-Media-Player"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/velo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/velo-light.svg" /><img alt="Velo — Monochrome OLED Android Media Player" src="./assets/cards/velo-dark.svg" width="402" /></picture></a>
+
+  <br />
+
+  <a href="https://github.com/SMAbbasHussain/Video-Compressor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/compressor-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/compressor-light.svg" /><img alt="Compressor — Desktop Batch Video Compressor" src="./assets/cards/compressor-dark.svg" width="402" /></picture></a>
+  &nbsp;
+  <a href="https://github.com/pulls?q=is%3Apr+author%3ASMAbbasHussain+-user%3ASMAbbasHussain"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/oss-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/oss-light.svg" /><img alt="Open-Source Contributions — Upstream PRs" src="./assets/cards/oss-dark.svg" width="402" /></picture></a>
 
   <br />
   <sub>
-    <b>Quick Links:</b>
-    <a href="https://sync-wave-tan.vercel.app">SyncWave Live Demo</a> ·
-    <a href="https://github.com/SMAbbasHussain/Video-Compressor/releases">Compressor Windows Installer</a> ·
+    <b>Live &amp; Releases:</b>
+    <a href="https://rivchat.web.app/">Riv Web</a> ·
+    <a href="https://play.google.com/store/apps/details?id=app.bigbadcookie.riv">Riv Play Store</a> ·
+    <a href="https://inklink.xyz">InkLink</a> ·
+    <a href="https://sync-wave-tan.vercel.app">SyncWave</a> ·
+    <a href="https://github.com/SMAbbasHussain/snipmux/releases/latest">SnipMux v0.8.1</a> ·
+    <a href="https://github.com/SMAbbasHussain/Video-Compressor/releases">Compressor</a>
+    <br />
     <!-- OSS_LINKS_START -->
     <b>Merged:</b> <a href="https://github.com/jackwener/OpenCLI/pull/2898"><b>OpenCLI</b></a>, <a href="https://github.com/pypa/pipenv/pull/6885"><b>Pipenv</b></a>, <a href="https://github.com/unocss/unocss/pull/5527"><b>UnoCSS</b></a>, <a href="https://github.com/lsd-rs/lsd/pull/1260"><b>lsd</b></a>, <a href="https://github.com/open-gsd/gsd-core/pull/7034"><b>gsd-core</b></a>, <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">+4 more</a> · <b>Active PRs:</b> <a href="https://github.com/mermaid-js/mermaid/pull/9330">Mermaid</a>, <a href="https://github.com/danielmiessler/Fabric/pull/2420">Fabric</a>, <a href="https://github.com/asdf-vm/asdf/pull/2359">asdf</a>, <a href="https://github.com/uutils/coreutils/pull/17578">coreutils</a>, <a href="https://github.com/PuerkitoBio/goquery/pull/653">goquery</a> (<a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ASMAbbasHussain+-user%3ASMAbbasHussain">+25 more</a>)
     <!-- OSS_LINKS_END -->

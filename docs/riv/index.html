@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Opening Riv…</title>
+    <script>
+      (function () {
+        var playStoreUrl = "https://play.google.com/store/apps/details?id=app.bigbadcookie.riv";
+        var webAppUrl = "https://rivchat.web.app/";
+        var ua = navigator.userAgent || navigator.vendor || "";
+        var isAndroid = /Android/i.test(ua);
+        window.location.replace(isAndroid ? playStoreUrl : webAppUrl);
+      })();
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=https://rivchat.web.app/" />
+    </noscript>
+    <style>
+      :root { color-scheme: dark light; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #0d1117;
+        color: #c9d1d9;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      .card {
+        max-width: 360px;
+        padding: 28px;
+        border-radius: 14px;
+        background: #131924;
+        border: 1px solid #262c36;
+        text-align: center;
+      }
+      h1 { margin: 0 0 8px; font-size: 20px; color: #edc98f; }
+      p { margin: 0 0 18px; font-size: 13px; color: #8b949e; }
+      .links { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+      a {
+        padding: 9px 14px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        border: 1px solid #2b323e;
+        background: #161b22;
+        color: #f0f6fc;
+      }
+      a.primary { border-color: rgba(237, 201, 143, 0.45); color: #edc98f; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Opening Riv…</h1>
+      <p>Redirecting to Google Play on Android or the live web app on desktop.</p>
+      <div class="links">
+        <a class="primary" href="https://rivchat.web.app/">Open Web App</a>
+        <a href="https://play.google.com/store/apps/details?id=app.bigbadcookie.riv">Google Play</a>
+      </div>
+    </main>
+  </body>
+</html>
