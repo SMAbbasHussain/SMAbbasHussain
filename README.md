@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://abbashussain.vercel.app">
+  <a href="https://abbashussain.vercel.app" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
@@ -26,11 +26,11 @@
 
   <br />
 
-  <a href="https://abbashussain.vercel.app">
+  <a href="https://abbashussain.vercel.app" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-abbashussain.vercel.app-161b22?style=for-the-badge&logo=vercel&logoColor=edc98f&labelColor=0d1117" alt="Portfolio" />
   </a>
   &nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abbashussain4359@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abbashussain4359@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/abbashussain4359%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=d97757" alt="Email abbashussain4359@gmail.com" />
   </a>
   &nbsp;
@@ -47,9 +47,9 @@
 ## Featured Work
 
 <div align="center">
-  <a href="https://smabbashussain.github.io/SMAbbasHussain/riv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/riv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/riv-light.svg" /><img alt="Riv — Encrypted Real-Time Social, Voice &amp; Multiplayer Games" src="./assets/cards/riv-dark.svg" width="402" /></picture></a>
+  <a href="https://smabbashussain.github.io/SMAbbasHussain/riv/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/riv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/riv-light.svg" /><img alt="Riv — Encrypted Real-Time Social, Voice &amp; Multiplayer Games" src="./assets/cards/riv-dark.svg" width="402" /></picture></a>
   &nbsp;
-  <a href="https://inklink.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/inklink-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/inklink-light.svg" /><img alt="InkLink — CRDT Collaborative Canvas &amp; Voice Studio" src="./assets/cards/inklink-dark.svg" width="402" /></picture></a>
+  <a href="https://inklinkapp.xyz" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/inklink-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/inklink-light.svg" /><img alt="InkLink — CRDT Collaborative Canvas &amp; Voice Studio" src="./assets/cards/inklink-dark.svg" width="402" /></picture></a>
   <br />
   <a href="https://github.com/SMAbbasHussain/snipmux"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/snipmux-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/snipmux-light.svg" /><img alt="SnipMux — Pure-Rust GPU Lossless Video Trimmer" src="./assets/cards/snipmux-dark.svg" width="402" /></picture></a>
   &nbsp;
@@ -65,10 +65,10 @@
   <br /><br />
   <sub>
     <b>Live &amp; Releases:</b>
-    <a href="https://rivchat.web.app/">Riv Web</a> ·
-    <a href="https://play.google.com/store/apps/details?id=app.bigbadcookie.riv">Riv Play Store</a> ·
-    <a href="https://inklink.xyz">InkLink</a> ·
-    <a href="https://sync-wave-tan.vercel.app">SyncWave</a> ·
+    <a href="https://rivchat.web.app/" target="_blank" rel="noopener noreferrer">Riv Web</a> ·
+    <a href="https://play.google.com/store/apps/details?id=app.bigbadcookie.riv" target="_blank" rel="noopener noreferrer">Riv Play Store</a> ·
+    <a href="https://inklinkapp.xyz" target="_blank" rel="noopener noreferrer">InkLink</a> ·
+    <a href="https://sync-wave-tan.vercel.app" target="_blank" rel="noopener noreferrer">SyncWave</a> ·
     <a href="https://github.com/SMAbbasHussain/snipmux/releases/latest">SnipMux v0.8.1</a> ·
     <a href="https://github.com/SMAbbasHussain/Video-Compressor/releases">Compressor</a>
     <br />
