@@ -50,26 +50,19 @@
   <a href="https://smabbashussain.github.io/SMAbbasHussain/riv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/riv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/riv-light.svg" /><img alt="Riv — Encrypted Real-Time Social, Voice &amp; Multiplayer Games" src="./assets/cards/riv-dark.svg" width="402" /></picture></a>
   &nbsp;
   <a href="https://inklink.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/inklink-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/inklink-light.svg" /><img alt="InkLink — CRDT Collaborative Canvas &amp; Voice Studio" src="./assets/cards/inklink-dark.svg" width="402" /></picture></a>
-
   <br />
-
   <a href="https://github.com/SMAbbasHussain/snipmux"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/snipmux-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/snipmux-light.svg" /><img alt="SnipMux — Pure-Rust GPU Lossless Video Trimmer" src="./assets/cards/snipmux-dark.svg" width="402" /></picture></a>
   &nbsp;
   <a href="https://github.com/SMAbbasHussain/Reforge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/reforge-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/reforge-light.svg" /><img alt="Reforge — AI Composition Platform" src="./assets/cards/reforge-dark.svg" width="402" /></picture></a>
-
   <br />
-
   <a href="https://github.com/SMAbbasHussain/SyncWave"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/syncwave-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/syncwave-light.svg" /><img alt="SyncWave — Local-First Real-Time Messaging" src="./assets/cards/syncwave-dark.svg" width="402" /></picture></a>
   &nbsp;
   <a href="https://github.com/SMAbbasHussain/Android-Media-Player"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/velo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/velo-light.svg" /><img alt="Velo — Monochrome OLED Android Media Player" src="./assets/cards/velo-dark.svg" width="402" /></picture></a>
-
   <br />
-
   <a href="https://github.com/SMAbbasHussain/Video-Compressor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/compressor-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/compressor-light.svg" /><img alt="Compressor — Desktop Batch Video Compressor" src="./assets/cards/compressor-dark.svg" width="402" /></picture></a>
   &nbsp;
   <a href="https://github.com/pulls?q=is%3Apr+author%3ASMAbbasHussain+-user%3ASMAbbasHussain"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/oss-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/oss-light.svg" /><img alt="Open-Source Contributions — Upstream PRs" src="./assets/cards/oss-dark.svg" width="402" /></picture></a>
-
-  <br />
+  <br /><br />
   <sub>
     <b>Live &amp; Releases:</b>
     <a href="https://rivchat.web.app/">Riv Web</a> ·
